@@ -201,6 +201,6 @@ Have a look at the [Wiki pages of Gradoop](https://github.com/dbs-leipzig/gradoo
   ```
 </details>
 
-## <a name="Matching"></a> Pattern Matching
+## <a name="Matching"></a>Lesson 3 - Pattern Matching
 
-## <a name="Complex"></a> Complex social network analysis
+## <a name="Complex"></a>Lesson 4 -  Complex social network analysis
