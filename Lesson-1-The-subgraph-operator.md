@@ -1,7 +1,6 @@
 ## Test Data Schema
-```{r, out.width="0.3\\linewidth", include=TRUE, fig.align="center", fig.cap=c("LDBC Schema"), echo=FALSE}
-knitr::include_graphics("https://github.com/dbs-leipzig/gradoop-tutorial/blob/master/slides/data-schema.pdf")
-```
+
+![Image Title](https://github.com/dbs-leipzig/gradoop-tutorial/blob/master/slides/data-schema.pdf){width=65%}
 
 
 ### Task 1 - Filter by label
