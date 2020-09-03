@@ -7,10 +7,7 @@ Have a look at the [Wiki pages of Gradoop - Query](https://github.com/dbs-leipzi
   <summary>Solution</summary>
 
   ```java
-    graph = graph.query(
-      // add query string here
-      "MATCH (p1:person)-[:knows]->(p2:person) WHERE p2.firstName=\"John\" AND p2.lastName=\"Jones\""
-    ).reduce(new ReduceCombination<>());
+    "MATCH (p1:person)-[:knows]->(p2:person) WHERE p2.firstName=\"John\" AND p2.lastName=\"Jones\""
   ```
 How many persons know him? Answer: 2
 </details>
@@ -22,7 +19,7 @@ How many persons know him? Answer: 2
   <summary>Solution</summary>
 
   ```java
-        "MATCH ()-[:isLocatedIn]->(c:city) WHERE c.name=\"Bangkok\""
+    "MATCH ()-[:isLocatedIn]->(c:city) WHERE c.name=\"Bangkok\""
   ```
 </details>
 
