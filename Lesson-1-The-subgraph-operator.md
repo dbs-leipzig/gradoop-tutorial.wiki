@@ -1,6 +1,6 @@
 ## Test Data Schema
 
-![Image Title](/images/data-schema.pdf){width=65%}
+![Image Title](images/data-schema.pdf){width=65%}
 
 
 ### Task 1 - Filter by label
