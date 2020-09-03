@@ -1,5 +1,5 @@
 # Setup
-The following explains which software is required throughout the tutorial.
+The following explains which software is required for the Gradoop tutorial.
 
 ## Java 
 
