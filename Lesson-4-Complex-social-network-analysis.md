@@ -31,3 +31,4 @@ How many persons know him? Answer: 2
 ### Bonus - Playground
 * Play around with the operators Gradoop offers to learn more about the possibilities of distributed graph analytics.
 * Execute different Operators and Algorithms on Logical Graphs or Graph Collections.
+* Take a look at our [publications](https://dbs.uni-leipzig.de/research/projects/gradoop) about Gradoop
