@@ -1,5 +1,7 @@
 Have a look at the [Wiki pages of Gradoop - Query](https://github.com/dbs-leipzig/gradoop/wiki/Unary-Logical-Graph-Operators#gdl-pattern-matching-with-query) for further details about this operator.
 
+![LDBC Schema](https://github.com/dbs-leipzig/gradoop-tutorial/blob/master/slides/data-schema.png)
+
 ### Task 1 - Friendship Graph
 * Find all persons that know "John Jones".
 
