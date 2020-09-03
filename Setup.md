@@ -54,3 +54,13 @@ Maven home: /usr/share/maven
 Java version: 1.8.0_265, vendor: Private Build, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
 
 ```
+
+## Test Execution
+First clone the git [gradoop-tutorial](https://github.com/dbs-leipzig/gradoop-tutorial) repository.
+```
+git clone https://github.com/dbs-leipzig/gradoop-tutorial.git
+```
+Execute our Hello World example class.
+```
+$ mvn exec:java -Dexec.mainClass="org.gradoop.tutorial.HalloWorld"
+```
