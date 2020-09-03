@@ -1,8 +1,7 @@
 Have a look at the [Wiki pages of Gradoop - Query](https://github.com/dbs-leipzig/gradoop/wiki/Unary-Logical-Graph-Operators#keyedgrouping) for further details about this operator. There are several pre-defined [aggregations](https://github.com/dbs-leipzig/gradoop/wiki/Unary-Logical-Graph-Operators#aggregation) available.
 
 ### Task 1 - Friendship Graph
-* Find all friends of John Jones (assuming that knowing someone is equal to a friendOf relationship)
-
+* Find all persons that know "John Jones".
 
 <details>
   <summary>Solution</summary>
