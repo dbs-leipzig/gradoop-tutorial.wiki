@@ -15,8 +15,8 @@ Have a look at the [Wiki pages of Gradoop - Query](https://github.com/dbs-leipzi
 How many persons know him? Answer: 2
 </details>
 
-### Task 2 - Find all Persons and University's located in Bangkok
-
+### Task 2 - Locations
+* Find all entities that are located in Bangkok
 
 <details>
   <summary>Solution</summary>
