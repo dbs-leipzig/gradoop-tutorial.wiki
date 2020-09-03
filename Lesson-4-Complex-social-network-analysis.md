@@ -1,1 +1,32 @@
-tbd.
+Have a look at the [Wiki pages of Gradoop](https://github.com/dbs-leipzig/gradoop/wiki/) for further details.
+
+### Task  - Distribution of male and females students at the given universities.
+* Create a graph that show how many males and females are studying at the universities in the test data
+
+<details>
+  <summary>Solution</summary>
+
+  ```java
+   graph = graph.vertexInducedSubgraph(new LabelIsIn<>(
+      "person", "university"));
+
+    graph = graph
+      .query(
+        "MATCH (p1:person)-[:studyAt]->(u:university)")
+      .reduce(new ReduceCombination<>());
+
+    // group on vertex and edge labels + count grouped edges
+    LogicalGraph groupedGraph  = graph.callForGraph(
+      new Grouping.GroupingBuilder()
+        .setStrategy(GroupingStrategy.GROUP_COMBINE)
+        .addVertexGroupingKey("gender")
+        .addVertexGroupingKey("name")
+        .useEdgeLabel(true).useVertexLabel(true)
+        .addEdgeAggregateFunction(new Count())
+        .build());
+  ```
+How many persons know him? Answer: 2
+</details>
+
+### Bonus - Playground
+* Play around with the operators Gradoop offers to learn more about the possibilities of Gradoop offers.
