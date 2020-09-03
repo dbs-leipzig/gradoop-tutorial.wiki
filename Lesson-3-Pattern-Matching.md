@@ -26,7 +26,7 @@ How many persons know him? Answer: 2
 ### Task 3 - Construct
 * Find all Persons that are creators of Posts located in "Senegal"
 * Posts should not be in the result set (use construct pattern)
-* See the documentation about construct pattern [here](https://github.com/dbs-leipzig/gradoop/wiki/Unary-Logical-Graph-Operators#gdl-pattern-matching-with-query) 
+* See the documentation about construct pattern [here](https://github.com/dbs-leipzig/gradoop/wiki/Unary-Logical-Graph-Operators#construct-example) 
 
 <details>
   <summary>Solution</summary>
