@@ -8,9 +8,9 @@ Have a look at the [Wiki pages of Gradoop - Query](https://github.com/dbs-leipzi
   <summary>Solution</summary>
 
   ```java
-      graph = graph.query(
+    graph = graph.query(
       // add query string here
-      "MATCH (p1:person)-[:knows]->(p2:person) WHERE p1.firstName=\"John\" AND p1.lastName=\"Jones\""
+      "MATCH (p1:person)-[:knows]->(p2:person) WHERE p2.firstName=\"John\" AND p2.lastName=\"Jones\""
     ).reduce(new ReduceCombination<>());
   ```
 </details>
