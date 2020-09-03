@@ -29,4 +29,5 @@ How many persons know him? Answer: 2
 </details>
 
 ### Bonus - Playground
-* Play around with the operators Gradoop offers to learn more about the possibilities of Gradoop offers.
+* Play around with the operators Gradoop offers to learn more about the possibilities of distributed graph analytics.
+* Execute different Operators and Algorithms on Logical Graphs or Graph Collections.
