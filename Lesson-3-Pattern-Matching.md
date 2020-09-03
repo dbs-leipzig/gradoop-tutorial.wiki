@@ -23,36 +23,16 @@ How many persons know him? Answer: 2
   ```
 </details>
 
-### Task 3 - 
+### Task 3 - Construct
+* Find all Persons that are creators of Posts located in "Senegal"
+* Posts should not be in the result set (use construct pattern)
+* See the documentation about construct pattern [here](https://github.com/dbs-leipzig/gradoop/wiki/Unary-Logical-Graph-Operators#gdl-pattern-matching-with-query) 
 
 <details>
   <summary>Solution</summary>
 
   ```java
-  graph = graph.callForGraph(
-      new KeyedGrouping<>(
-        Arrays.asList(GroupingKeys.label(), new GetYearOfDate<>()),
-        Arrays.asList(new Count(), new MinProperty("age"), new MaxProperty("age")),
-        Arrays.asList(GroupingKeys.label()),
-        Arrays.asList(new Count())
-      )
-    );
-  ```
-
-
-  ```java
-  private static class GetYearOfDate<V extends Vertex> implements KeyFunction<V, String> {
-
-    @Override
-    public String getKey(V vertex) {
-      String dayOfWeek = "unknown";
-      if (vertex.hasProperty("birthday")) {
-        dayOfWeek = vertex.getPropertyValue("birthday").getDate().getDayOfWeek().name();
-      }
-      return dayOfWeek;
-    }
-
-   ...
-  }
+      "MATCH (p:person)<-[:hasCreator]-(:post)-[:isLocatedIn]->(co:country) WHERE co.name=\"Senegal\"",
+      "(p)-[e_new:isLocatedIn]->(co)"
   ```
 </details>
