@@ -3,8 +3,8 @@ The following explains which software is required throughout the tutorial.
 
 ## Java 
 
-For the Gradoop-Tutorial java 8 and maven 3.* is required.
-Install Java 8 (Unix). For Windows see [here](https://www.java.com/en/download/help/windows_manual_download.xml).
+For the Gradoop-Tutorial java 8 is required.
+Install Java 8 (Unix). For Windows installation see [here](https://www.java.com/en/download/help/windows_manual_download.xml).
 ```
 sudo apt install openjdk-8-jdk
 ```
@@ -36,4 +36,21 @@ There are 2 choices for the alternative java (providing /usr/bin/java).
   2            /usr/lib/jvm/java-8-oracle/bin/java     1062      manual mode
 
 Press enter to keep the current choice[*], or type selection number:
+```
+## Maven
+
+Installation of maven 3 (Unix). For Windows installation see [here](https://docs.wso2.com/display/IS323/Installing+Apache+Maven+on+Windows).
+```
+sudo apt install maven
+```
+Check maven version:
+```
+mvn -version 
+```
+Output should look like this: 
+```
+Apache Maven 3.6.3
+Maven home: /usr/share/maven
+Java version: 1.8.0_265, vendor: Private Build, runtime: /usr/lib/jvm/java-8-openjdk-amd64/jre
+
 ```
