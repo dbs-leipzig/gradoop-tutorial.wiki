@@ -4,6 +4,10 @@ The following explains which software is required throughout the tutorial.
 ## Java 
 
 For the Gradoop-Tutorial java 8 and maven 3.* is required.
+Install Java 8 (Unix). For Windows see [here](https://www.java.com/en/download/help/windows_manual_download.xml).
+```
+sudo apt install openjdk-8-jdk
+```
 
 Check Java Version:
 ```
@@ -15,7 +19,7 @@ The output should be something like:
 openjdk version "1.8.0_265"
 ```
 
-If multiple Java versions are installed just change the java default:
+If multiple Java versions are installed just change the java default (Unix):
 ```
 sudo update-alternatives --config java
 ```
