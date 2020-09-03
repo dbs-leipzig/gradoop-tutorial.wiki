@@ -15,21 +15,14 @@ Have a look at the [Wiki pages of Gradoop - Query](https://github.com/dbs-leipzi
 How many persons know him? Answer: 2
 </details>
 
-### Task 2 - 
+### Task 2 - Find all Persons and University's located in Bangkok
 
 
 <details>
   <summary>Solution</summary>
 
   ```java
-  graph = graph.callForGraph(
-      new KeyedGrouping<>(
-        Arrays.asList(GroupingKeys.label(), GroupingKeys.property("gender")),
-        Arrays.asList(new Count(), new AverageProperty("age")),
-        Arrays.asList(GroupingKeys.label(), GroupingKeys.property("classYear")),
-        Arrays.asList(new Count())
-      )
-    );
+        "MATCH ()-[:isLocatedIn]->(c:city) WHERE c.name=\"Bangkok\""
   ```
 </details>
 
