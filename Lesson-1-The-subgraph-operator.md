@@ -1,7 +1,6 @@
 ## Test Data Schema
 
-<img src="../images/data-schema.pdf" alt="some text"  width="4200" height="4200">
-
+![LDBC Schema](https://github.com/dbs-leipzig/gradoop-tutorial/blob/master/slides/data-schema.pdf)
 
 ### Task 1 - Filter by label
 * Create a subgraph that contains ‘person’ vertices and ‘knows’ edges only.
