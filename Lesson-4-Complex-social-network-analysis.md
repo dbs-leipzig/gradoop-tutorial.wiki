@@ -1,7 +1,7 @@
 Have a look at the [Wiki pages of Gradoop](https://github.com/dbs-leipzig/gradoop/wiki/) for further details.
 
 ### Task  - Distribution of male and females students at the given universities.
-* Create a graph that show how many males and females are studying at the universities in the test data
+* Create a graph that show how many males and females are studying at the universities contained in the test data
 
 <details>
   <summary>Solution</summary>
