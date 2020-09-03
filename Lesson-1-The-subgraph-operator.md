@@ -1,6 +1,6 @@
 ## Test Data Schema
 
-![Image Title](../../images/data-schema.pdf){width=65%}
+<img src="https://github.com/dbs-leipzig/gradoop-tutorial/blob/master/slides/data-schema.pdf" alt="some text"  width="4200" height="4200">
 
 
 ### Task 1 - Filter by label
