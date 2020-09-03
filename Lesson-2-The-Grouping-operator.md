@@ -1,5 +1,6 @@
 Have a look at the [Wiki pages of Gradoop](https://github.com/dbs-leipzig/gradoop/wiki/Unary-Logical-Graph-Operators#keyedgrouping) for further details about this operator. There are several pre-defined [aggregations](https://github.com/dbs-leipzig/gradoop/wiki/Unary-Logical-Graph-Operators#aggregation) available.
 
+## Test Data Schema
 ![LDBC Schema](https://github.com/dbs-leipzig/gradoop-tutorial/blob/master/slides/data-schema.png)
 
 ### Task 1 - Schema graph
