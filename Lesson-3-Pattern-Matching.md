@@ -12,6 +12,7 @@ Have a look at the [Wiki pages of Gradoop - Query](https://github.com/dbs-leipzi
       "MATCH (p1:person)-[:knows]->(p2:person) WHERE p2.firstName=\"John\" AND p2.lastName=\"Jones\""
     ).reduce(new ReduceCombination<>());
   ```
+How many persons know him? Answer: 2
 </details>
 
 ### Task 2 - 
