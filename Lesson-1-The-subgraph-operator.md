@@ -1,6 +1,7 @@
 ## Test Data Schema
 
 ![LDBC Schema](https://github.com/dbs-leipzig/gradoop-tutorial/blob/master/slides/data-schema.png)
+> All labels are lowercase in our dataset, so please use 'person' instead of 'Person' in your tasks.
 
 ### Task 1 - Filter by label
 * Create a subgraph that contains ‘person’ vertices and ‘knows’ edges only.
