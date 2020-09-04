@@ -72,5 +72,5 @@ git clone https://github.com/dbs-leipzig/gradoop-tutorial.git
 ```
 Execute our Hello World example class.
 ```
-mvn exec:java -Dexec.mainClass="org.gradoop.tutorial.HalloWorld"
+mvn exec:java -Dexec.mainClass="org.gradoop.tutorial.HelloWorld"
 ```
