@@ -2,7 +2,7 @@ Have a look at the [Wiki pages of Gradoop - Query](https://github.com/dbs-leipzi
 
 ## Test Data Schema
 ![LDBC Schema](https://github.com/dbs-leipzig/gradoop-tutorial/blob/master/slides/data-schema.png)
-> All labels are lowercase in our dataset, so please use 'person' instead of 'Person' in your tasks.
+> All labels start with a lowercase letter in our dataset, so please use 'person' instead of 'Person' in your tasks.
 
 ### Task 1 - Friendship Graph
 * Find all persons that know "John Jones".
